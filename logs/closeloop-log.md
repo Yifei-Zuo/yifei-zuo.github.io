@@ -59,3 +59,9 @@
 - Added "I've recently been developing an agent RSI system for complex research." as the first sentence in the Research section.
 - Kept the approved RSI abbreviation and existing body typography.
 - Validated the placement and line wrapping through refreshed desktop and mobile screenshots.
+
+## 2026-11-17 - Work history and OpenAI preview
+- Consolidated previous work with Tilde Research, Together AI, Snowflake AI Research, and SenseTime into one past-tense sentence.
+- Added "(now at OpenAI)" after Tilde Research, using body typography for the surrounding text and a monospace OpenAI link.
+- Added the OpenAI homepage screenshot and preview manifest entry while preserving existing previews and the compact Research section without a project list.
+- Validated desktop and mobile screenshots, mixed typography, link highlighting, preview hover/focus and dismissal, and touch-device preview suppression.
