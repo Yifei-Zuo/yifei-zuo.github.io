@@ -13,13 +13,6 @@
 }
 
 @font-face {
-  font-family: 'Optima';
-  src: local('Optima'), url('../fonts/Optima.ttc') format('truetype-collection');
-  font-weight: bold;
-  font-style: normal;
-}
-
-@font-face {
   font-family: 'Pragmata Pro';
   src: local('Pragmata Pro'), url('../fonts/Pragmata\ Pro\ Regular.otf') format('opentype');
   font-weight: normal;

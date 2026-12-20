@@ -90,6 +90,33 @@ h2, h3 {
   font-size: 1.4em;
 }
 
+/* Keep the heading text selectable and use it directly in print and high contrast. */
+.home-heading {
+  font-family: Optima, "Latin Modern Sans", sans-serif;
+}
+
+@media screen and (forced-colors: none) {
+  .home-heading:has(> svg > path) {
+    position: relative;
+    color: transparent;
+  }
+
+  .home-heading:has(> svg > path) > svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 0.913em; /* 23px line box at the default 25.2px heading size */
+    width: auto;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .home-heading:has(> svg > path)::selection {
+    color: transparent;
+    background: #b3d7ff;
+  }
+}
+
 h4, h5, h6 {
     font-family: 'Optima';
     text-align: left;
